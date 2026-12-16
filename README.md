@@ -19,10 +19,10 @@ Dynamic: install rnpix, then from this directory:
     export RNPIX_ROOT=$PWD
     rnpix meta .
     rnpix db build .
-    rnpix server --port 1625
+    rnpix server
 
 `RNPIX_ROOT` is where `rnpix.sqlite` is written and read. Use another
-`--port` if a server is already on 1625. Open http://localhost:1625. Try
-`pelican`, `exploding star` (matches by meaning), or `neb` (suggests
-`nebula`). `rnpix meta` needs the `claude` command for keywords, or Ollama
-with `--model qwen3:8b`.
+`--port` (e.g. `rnpix server --port 1626`) if a server is already on 1625.
+Open http://localhost:1625. Try `pelican`, `exploding star` (matches by
+meaning), or `neb` (suggests `nebula`). `rnpix meta` needs the `claude`
+command for keywords, or Ollama with `--model qwen3:8b`.
