@@ -15,10 +15,13 @@ Static: open `index.html` in a browser and search, e.g. `pelican` or `2010`.
 
 Dynamic: install rnpix, then from this directory:
 
+    export RNPIX_ROOT=$PWD
     rnpix meta .
     rnpix db build .
-    rnpix server
+    rnpix server --port 1625
 
-and open http://localhost:1625. Try `pelican`, `exploding star` (matches by
-meaning), or `neb` (suggests `nebula`). `rnpix meta` needs the `claude` command
-for keywords, or Ollama with `--model qwen3:8b`.
+`RNPIX_ROOT` is where `rnpix.sqlite` is written and read. Use another
+`--port` if a server is already on 1625. Open http://localhost:1625. Try
+`pelican`, `exploding star` (matches by meaning), or `neb` (suggests
+`nebula`). `rnpix meta` needs the `claude` command for keywords, or Ollama
+with `--model qwen3:8b`.
