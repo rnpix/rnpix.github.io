@@ -15,12 +15,15 @@
                 "base",
                 "crew",
                 "crowd",
-                "event",
+                "human",
+                "man",
                 "military",
                 "mission",
                 "people",
                 "person",
                 "space",
+                "spacecraft",
+                "spaceflight",
                 "vehicle"
             ]
         }
