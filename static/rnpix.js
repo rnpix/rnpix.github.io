@@ -27,7 +27,7 @@ var rnpix = {
 
     image: function(fileIndex) {
         return rnpix.index.links[fileIndex]
-            + '/50/'
+            + '/200/'
             + rnpix.index.images[fileIndex]
             + '.jpg';
     },
