@@ -15,6 +15,7 @@ Static: open `index.html` in a browser and search, e.g. `pelican` or `2010`.
 
 Dynamic: install rnpix, then from this directory:
 
+    pip install git+https://github.com/robnagler/rnpix.git
     export RNPIX_ROOT=$PWD
     rnpix meta .
     rnpix db build .
