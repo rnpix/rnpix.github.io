@@ -68,6 +68,9 @@ figure {
 }
 
 .rnpix_search_widget figure img {
+  height: 50px;
+  max-width: 100px;
+  object-fit: cover;
   vertical-align: top;
 }
 
